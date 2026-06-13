@@ -71,6 +71,7 @@
     <Content Include="CuentasDelete.aspx" />
     <Content Include="CuentasRead.aspx" />
     <Content Include="CuentasUpdate.aspx" />
+    <Content Include="Menu Principal.aspx" />
     <Content Include="MovimientosCreate.aspx" />
     <Content Include="MovimientosDelete.aspx" />
     <Content Include="MovimientosRead.aspx" />
@@ -105,6 +106,13 @@
     </Compile>
     <Compile Include="CuentasUpdate.aspx.designer.cs">
       <DependentUpon>CuentasUpdate.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Menu Principal.aspx.cs">
+      <DependentUpon>Menu Principal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Menu Principal.aspx.designer.cs">
+      <DependentUpon>Menu Principal.aspx</DependentUpon>
     </Compile>
     <Compile Include="MovimientosCreate.aspx.cs">
       <DependentUpon>MovimientosCreate.aspx</DependentUpon>
